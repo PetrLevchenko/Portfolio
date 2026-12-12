@@ -135,12 +135,37 @@ h1 {
 
 .foto {
   width: 100%;
+  margin-bottom: 104px;
 }
+
 .foto img {
   width: 100%;
   height: auto;
   object-fit: cover;
   object-position: center;
+}
+
+.about-me {
+  background-color: rgba(246, 246, 246, 1);
+  color: rgba(7, 7, 7, 1);
+  font-size: 18px;
+  text-align: center;
+  padding: 113px 0 107px;
+  letter-spacing: -1px;
+}
+
+.about-me h2 {
+  font-size: 34px;
+  margin-bottom: 12px;
+  letter-spacing: -2px;
+}
+
+.about-me p {
+  margin-bottom: 33px;
+}
+
+.about-me p:last-of-type {
+  margin-bottom: 0;
 }
 
 @media screen and (max-width: 1485.98px) {}
