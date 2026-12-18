@@ -194,11 +194,13 @@ h1 {
   flex-wrap: wrap;
   align-items: stretch;
 }
+
 .skills-item {
   display: flex;
   flex-direction: column;
   align-items: center;
 }
+
 .skills-item img {
   margin: 0 auto;
   margin-bottom: 24px;
@@ -224,6 +226,36 @@ h1 {
   margin-bottom: 0;
 }
 
+.portfolio {
+  padding-top: 104px;
+  background-color: rgba(246, 246, 246, 1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.portfolio h2 {
+  color: rgba(7, 7, 7, 1);
+  font-size: 34px;
+  margin-bottom: 47px;
+  letter-spacing: -1px;
+}
+
+.portfolio p {
+  color: rgba(7, 7, 7, 1);
+  font-size: 18px;
+  text-decoration-line: underline;
+  margin-bottom: 99px;
+  letter-spacing: -1px;
+}
+
+.portfolio img {
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+  margin-bottom: 41px;
+}
 
 @media screen and (max-width: 1485.98px) {}
 
@@ -233,7 +265,7 @@ h1 {
   .skills-cards {
     justify-content: center;
     gap: 40px;
-}
+  }
 }
 
 @media screen and (max-width: 575.98px) {
