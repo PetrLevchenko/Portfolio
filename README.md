@@ -8,6 +8,10 @@
   <img src="https://github.com/PetrLevchenko/Portfolio/blob/main/img/preview.png?raw=true" alt="Превью проекта" width="400">
 </a>
 
+<img src="https://github.com/PetrLevchenko/Portfolio/blob/main/img/preview-mobile.png?raw=true" alt="Превью проекта для мобилок">
+
+<img src="" alt="">
+
 ## 🛠 Технологии
 - HTML5 (семантическая верстка)
 - CSS3 (Flexbox, Grid, медиазапросы)
