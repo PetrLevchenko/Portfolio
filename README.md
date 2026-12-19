@@ -8,6 +8,10 @@
   <img src="https://github.com/PetrLevchenko/Portfolio/blob/main/img/preview.png?raw=true" alt="Превью проекта" width="400">
 </a>
 
+| Десктоп | Мобильная версия | Меню |
+|---------|------------------|------|
+| <img src="https://github.com/PetrLevchenko/Portfolio/blob/main/img/preview.png?raw=true" width="300" valign="top"> | <img src="https://github.com/PetrLevchenko/Portfolio/blob/main/img/preview-mobile.png?raw=true" width="200" valign="top"> | <img src="https://github.com/PetrLevchenko/Portfolio/blob/main/img/preview-modal.png?raw=true" width="200" valign="top"> |
+
 ## 🛠 Технологии
 - HTML5 (семантическая верстка)
 - CSS3 (Flexbox, Grid, медиазапросы)
