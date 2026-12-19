@@ -5,7 +5,7 @@
 ## 🚀 Демо
 
 <a href="https://petrlevchenko.github.io/Dae/">
-  <img src="https://github.com/PetrLevchenko/Dae/blob/main/img/preview.png?raw=true" alt="Превью проекта" width="400">
+  <img src="https://github.com/PetrLevchenko/Portfolio/blob/main/img/preview.png?raw=true" alt="Превью проекта" width="400">
 </a>
 
 ## 🛠 Технологии
