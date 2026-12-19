@@ -10,7 +10,7 @@
 
 <img src="https://github.com/PetrLevchenko/Portfolio/blob/main/img/preview-mobile.png?raw=true" alt="Превью проекта для мобилок">
 
-<img src="" alt="">
+<img src="https://github.com/PetrLevchenko/Portfolio/blob/main/img/preview-modal.png?raw=true" alt="Превью модального окна">
 
 ## 🛠 Технологии
 - HTML5 (семантическая верстка)
