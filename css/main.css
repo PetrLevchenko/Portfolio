@@ -257,6 +257,70 @@ h1 {
   margin-bottom: 41px;
 }
 
+.contacts {
+  padding: 102px 0;
+  margin: 0 auto;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.contacts h2 {
+  color: rgba(7, 7, 7, 1);
+  font-size: 34px;
+  letter-spacing: -2px;
+  margin-bottom: 20px;
+}
+
+.contacts p {
+  color: rgba(7, 7, 7, 1);
+  font-size: 18px;
+  letter-spacing: -1px;
+  line-height: 21px;
+  margin-bottom: 33px;
+}
+
+.contacts p:last-of-type {
+  color: rgba(130, 130, 130, 1);
+  font-size: 14px;
+  line-height: 17px;
+  letter-spacing: -1px;
+  margin-bottom: 0;
+}
+
+.contacts form {
+  margin-bottom: 86px;
+}
+
+.contacts input {
+  width: 180px;
+  height: 42px;
+  border-radius: 21px;
+  padding: 0 10px;
+  background-color: rgba(7, 7, 7, 1);
+  color: rgba(255, 255, 255, 1);
+}
+
+.contacts input::placeholder {
+  color: rgba(255, 255, 255, 1);
+  text-align: center;
+}
+
+.contacts input:focus-visible {
+  outline: 2px solid rgba(130, 130, 130, 1);
+}
+
+.logo-social {
+  max-width: 342px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-bottom: 45px;
+}
+
 @media screen and (max-width: 1485.98px) {}
 
 @media screen and (max-width: 1040.98px) {}
