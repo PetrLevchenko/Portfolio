@@ -4,7 +4,7 @@
 
 ## 🚀 Демо
 
-<a href="https://petrlevchenko.github.io/Dae/">
+<a href="https://petrlevchenko.github.io/Portfolio/">
   <img src="https://github.com/PetrLevchenko/Portfolio/blob/main/img/preview.png?raw=true" alt="Превью проекта" width="400">
 </a>
 
