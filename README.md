@@ -8,9 +8,9 @@
   <img src="https://github.com/PetrLevchenko/Portfolio/blob/main/img/preview.png?raw=true" alt="Превью проекта" width="400">
 </a>
 
-<img src="https://github.com/PetrLevchenko/Portfolio/blob/main/img/preview-mobile.png?raw=true" alt="Превью проекта для мобилок">
-
-<img src="https://github.com/PetrLevchenko/Portfolio/blob/main/img/preview-modal.png?raw=true" alt="Превью модального окна">
+| Десктоп | Мобильная версия | Меню |
+|---------|------------------|------|
+| <img src="https://github.com/PetrLevchenko/Portfolio/blob/main/img/preview.png?raw=true" width="300"> | <img src="https://github.com/PetrLevchenko/Portfolio/blob/main/img/preview-mobile.png?raw=true" width="200"> | <img src="https://github.com/PetrLevchenko/Portfolio/blob/main/img/preview-modal.png?raw=true" width="200"> |
 
 ## 🛠 Технологии
 - HTML5 (семантическая верстка)
