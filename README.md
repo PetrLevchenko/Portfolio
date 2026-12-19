@@ -26,5 +26,5 @@
 * Настроил адаптив с помощью Grid и Flexbox, используя гибкие свойства вместо жестких медиазапросов.
 
 ## 📦 Как запустить локально
-1. Склонируйте репозиторий: `git clone https://github.com/PetrLevchenko/Dae.git`
+1. Склонируйте репозиторий: `https://github.com/PetrLevchenko/Portfolio.git`
 2. Откройте файл `index.html` в браузере (или через Live Server в VS Code).
